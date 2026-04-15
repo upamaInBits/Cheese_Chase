@@ -1,4 +1,4 @@
-x# Cheese Chase 🎮
+# Cheese Chase
 
 A C++ arcade-style game inspired by classic space-invader mechanics, where the player navigates through levels, avoids obstacles, and interacts with game elements.
 
