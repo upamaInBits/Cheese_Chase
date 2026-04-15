@@ -2,7 +2,7 @@ x# Cheese Chase 🎮
 
 A C++ arcade-style game inspired by classic space-invader mechanics, where the player navigates through levels, avoids obstacles, and interacts with game elements.
 
-## 🧠 Overview
+## Overview
 Cheese Chase is a game developed in C++ that demonstrates core concepts of game programming such as object-oriented design, game loops, collision handling, and sprite rendering.
 
 ## Features
