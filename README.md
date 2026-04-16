@@ -1,4 +1,4 @@
-# Cheese Chase
+# Cheese Chase - 2D Game Development in C++ (Cheese Chase Game)
 
 A C++ arcade-style game inspired by classic space-invader mechanics, where the player navigates through levels, avoids obstacles, and interacts with game elements.
 
